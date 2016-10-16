@@ -1,3 +1,1 @@
-# v0.0.1
-###　2016-10-12
-> 毛坯版，只有基本功能，正在修bug，wiki稍后更新...
+Welcome! Welcome! Warmly welcome! 
