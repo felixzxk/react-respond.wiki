@@ -7,7 +7,7 @@
 |style|object|undefined|false|基础样式，此功能在不开放|
 |gbc|string|'transparent'|背景色，默认透明|
 |type|string|''|false|定义type属性，该属性值会绑定到dom的data-type属性上|
-|visible|boolean|true|false|定义按钮初始状态是否可见，true为可见|
+|visible|boolean|true|false|定义按钮是否可见，true为可见|
 
 ##callback
 |funcName|description|type|
